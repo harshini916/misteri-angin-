@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MISTERI ANGIN | Simulasi Tekanan 3D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌪️ MISTERI ANGIN</h1>
+  <p>MAKMAL SIMULASI TEKANAN UDARA 3D</p>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>Eksperimen Pergerakan Angin</h2>
+    <p>
+      Perhatikan bagaimana perbezaan tekanan udara
+      mempengaruhi pergerakan angin.
+    </p>
+  </section>
+
+  <section class="pressure-cards">
+    <div class="card high">
+      <h2>TEKANAN TINGGI</h2>
+      <p id="highValue">1020 hPa</p>
+      <small>Udara bergerak keluar</small>
+    </div>
+
+    <div class="card low">
+      <h2>TEKANAN RENDAH</h2>
+      <p id="lowValue">1010 hPa</p>
+      <small>Udara bergerak masuk</small>
+    </div>
+  </section>
+
+  <section id="simulation">
+    <div id="scene"></div>
+  </section>
+
+  <section class="controls">
+    <h2>KAWALAN EKSPERIMEN</h2>
+
+    <label for="pressure">
+      Perbezaan tekanan:
+      <strong id="pressureValue">10</strong> hPa
+    </label>
+
+    <input
+      type="range"
+      id="pressure"
+      min="1"
+      max="30"
+      value="10"
+    >
+
+    <div class="speed">
+      Kelajuan angin simulasi:
+      <strong id="speedValue">10</strong>
+      <span>unit ilustratif</span>
+    </div>
+
+    <button id="start">▶ MULA</button>
+    <button id="pause">Ⅱ HENTI</button>
+    <button id="reset">↻ RESET</button>
+  </section>
+
+  <section class="explanation">
+    <h2>FAHAMI FENOMENA ANGIN</h2>
+    <p>
+      Angin merupakan pergerakan udara secara mendatar
+      dari kawasan tekanan tinggi ke kawasan tekanan rendah.
+      Perbezaan tekanan menghasilkan daya kecerunan tekanan
+      yang mempengaruhi pergerakan udara.
+    </p>
+    <p id="feedback">
+      Cuba ubah peluncur untuk melihat perubahan
+      pergerakan zarah angin.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>© MISTERI ANGIN | Kit Digital Geografi Tingkatan 5</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
